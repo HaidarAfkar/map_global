@@ -22,8 +22,8 @@ DB_CONFIG = {
     "host": "10.101.110.235",
     "port": 5432,
     "database": "datamap",
-    "user": "haifriday",
-    "password": "PWDSuperKuat88!",
+    "user": "",
+    "password": "",
     "connect_timeout": 5,
 }
 

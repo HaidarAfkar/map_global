@@ -24,8 +24,8 @@ DB_CONFIG = {
     "host": "10.101.110.235",
     "port": 5432,
     "database": "datamap",
-    "user": "haifriday",
-    "password": "PWDSuperKuat88!",
+    "user": "",
+    "password": "",
 }
 
 # Output CSV path (same directory as this script)
